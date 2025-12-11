@@ -1,0 +1,13 @@
+<form class="text-lg p-4 space-y-4 bg-white rounded shadow-md text-center">
+    <div>
+        <label>Username:</label>
+        <input class="border-2 border-amber-300 py-2 px-4 rounded-lg ml-2" type="text" name="username" required />
+    </div>
+    <div>
+        <label for="password">Password:</label>
+        <input class="border-2 border-amber-300 py-2 px-4 rounded-lg ml-2" type="password" id="password" name="password" required />
+    </div>
+    <button class="bg-gray-500 border-none py-2 px-4 cursor-pointer rounded-lg" type="button" (click)="onLogin()">Login</button>
+
+    <a routerLink="/signup" class="bg-amber-500 py-2 px-4">Signup</a>
+</form>
