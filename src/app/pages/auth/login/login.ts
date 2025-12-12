@@ -1,5 +1,6 @@
 import { Component, inject } from '@angular/core';
 import { Router, RouterLink } from '@angular/router';
+import { AppConsts } from '../../../core/constants/constant';
 
 @Component({
   selector: 'app-login',
@@ -8,6 +9,8 @@ import { Router, RouterLink } from '@angular/router';
   styleUrl: './login.css',
 })
 export class Login {
+
+  appName = AppConsts.APP_NAME;
 
   route: Router = inject(Router);
 

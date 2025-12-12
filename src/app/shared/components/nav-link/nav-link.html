@@ -1,0 +1,15 @@
+<a 
+    routerLink="{{link}}" 
+    routerLinkActive
+    #rla="routerLinkActive" 
+
+    [ngClass]="rla.isActive ? activeClass : inactiveClass"
+    
+    class="flex flex-col items-center p-2 rounded-lg transition-colors duration-300">
+    
+    <i [ngClass]="iconClass" class="mb-1"></i>
+    
+    <span class="text-xs">
+        <ng-content></ng-content>
+    </span>
+</a>

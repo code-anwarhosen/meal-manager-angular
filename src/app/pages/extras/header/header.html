@@ -1,0 +1,42 @@
+<!-- Header -->
+<header class="bg-white shadow-sm border-b border-gray-200 p-2">
+    <div class="flex justify-between items-center px-4">
+        <div>
+            <h1 class="text-xl font-bold text-gray-800">
+                <i class="fas fa-utensils text-blue-500 mr-2"></i> 
+                {{ appName }}
+            </h1>
+        </div>
+
+        <!-- User Menu -->
+        <div class="relative">
+            <!-- User Icon Button -->
+            <button 
+                (click)="userMenuVisible = !userMenuVisible"
+                class="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center cursor-pointer">
+                <span class="text-blue-600 font-semibold">A</span>
+            </button>
+
+            <!-- Dropdown Menu -->
+            <div 
+                [ngClass]="{'opacity-100': userMenuVisible}" 
+                class="absolute right-0 mt-1 w-48 bg-white text-sm text-gray-700 rounded-md shadow-lg opacity-0 transition-opacity duration-300 ease-in-out"
+            >
+                <p class="block px-4 py-3 text-sm font-semibold text-gray-700 border-b border-gray-300">
+                    <i class="fas fa-user mr-2 text-gray-500"></i> 
+                    John Doe
+                </p>
+
+                <a class="block px-4 py-3 hover:bg-gray-200 cursor-pointer">
+                    <i class="fas fa-gear mr-2 text-gray-500"></i>Account Setting
+                </a>
+
+                <button 
+                    (click)="onLogoutClick()"
+                    class="w-full text-left px-4 py-3 hover:bg-gray-200 border-t border-gray-300 cursor-pointer">
+                    <i class="fas fa-sign-out-alt mr-2 text-gray-500"></i>Logout
+                </button>
+            </div>
+        </div>
+    </div>
+</header>

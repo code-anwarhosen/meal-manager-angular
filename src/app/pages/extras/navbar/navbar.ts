@@ -1,8 +1,9 @@
 import { Component } from '@angular/core';
+import { NavLink } from '../../../shared/components/nav-link/nav-link';
 
 @Component({
   selector: 'app-navbar',
-  imports: [],
+  imports: [NavLink],
   templateUrl: './navbar.html',
   styleUrl: './navbar.css',
 })

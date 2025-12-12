@@ -1,1 +1,31 @@
-<p>navbar works!</p>
+<!-- Bottom Navigation -->
+<nav class="fixed bottom-0 left-0 right-0 bg-white border-t border-gray-200 p-2 shadow-lg">
+    <div class="flex justify-around">
+        <nav-link
+            link="/home"
+            iconClass="fas fa-home"
+            activeClass="text-blue-500"
+            inactiveClass="text-gray-500 hover:text-blue-500"
+        >
+            Home
+        </nav-link>
+
+        <nav-link
+            link="/meals"
+            iconClass="fas fa-utensils"
+            activeClass="text-blue-500"
+            inactiveClass="text-gray-500 hover:text-blue-500"
+        >
+            Meals
+        </nav-link>
+
+        <nav-link
+            link="/account"
+            iconClass="fas fa-user"
+            activeClass="text-blue-500"
+            inactiveClass="text-gray-500 hover:text-blue-500"
+        >
+            Account
+        </nav-link>
+    </div>
+</nav>

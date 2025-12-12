@@ -5,16 +5,12 @@ import { Layout } from './pages/extras/layout/layout';
 export const routes: Routes = [
     {
         path: '',
-        redirectTo: 'login',
+        redirectTo: 'auth',
         pathMatch: 'full'
     },
     {
-        path: 'login',
-        loadComponent: () => import('./pages/auth/login/login').then(m => m.Login)
-    },
-    {
-        path: 'signup',
-        loadComponent: () => import('./pages/auth/signup/signup').then(m => m.Signup)
+        path: 'auth',
+        loadChildren: () => import('./pages/auth/auth.routes').then(m => m.AuthRoutes)
     },
     {
         path: '',
