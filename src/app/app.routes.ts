@@ -19,6 +19,14 @@ export const routes: Routes = [
             {
                 path: 'home',
                 loadComponent: () => import('./pages/home/dashboard/dashboard').then(m => m.Dashboard)
+            },
+            {
+                path: 'meals',
+                loadComponent: () => import('./pages/meals/track-meals/track-meals').then(m => m.TrackMeals)
+            },
+            {
+                path: 'account',
+                loadComponent: () => import('./pages/user/account/account').then(m => m.Account)
             }
         ]
     },

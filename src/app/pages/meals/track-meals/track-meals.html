@@ -1,0 +1,86 @@
+<!-- Main Content -->
+<main class="p-2 pb-20 md:px-36">
+    <!-- Date Selection -->
+    <div class="bg-white rounded-lg shadow-sm py-4 px-6 mb-2">
+        <div class="flex justify-between items-start mb-3">
+            <h2 class="text-lg font-bold text-gray-700">Track Meals</h2>
+        </div>
+
+        <div class="flex justify-between items-center mb-2">
+            <a href="" class="text-gray-500 hover:text-gray-700 p-2">
+                <i class="fas fa-chevron-left"></i>
+            </a>
+            
+            <div class="text-center flex-1">
+                <h2 class="text-lg font-semibold text-gray-700">December 13, 2025</h2>
+                <p class="text-sm text-gray-600">Saturday</p>
+            </div>
+            
+            <a href="" class="text-gray-500 hover:text-gray-700 p-2">
+                <i class="fas fa-chevron-right"></i>
+            </a>
+        </div>
+    </div>
+
+
+    <!-- Meal Entry Form -->
+    <form class="bg-white rounded-lg shadow-sm overflow-hidden">
+        <input type="hidden" name="meal_date" value="">
+
+        <!-- Table Header -->
+        <div class="grid grid-cols-4 gap-4 p-4 bg-gray-50 border-b border-gray-200 text-sm font-medium text-gray-700">
+            <div>Member</div>
+            <div class="text-center">Breakfast</div>
+            <div class="text-center">Lunch</div>
+            <div class="text-center">Dinner</div>
+        </div>
+
+        <!-- Member Rows -->
+        <div class="divide-y divide-gray-200">
+            <!-- Members -->
+            <div class="grid grid-cols-4 gap-4 p-4 items-center hover:bg-gray-50">
+                <div class="flex items-center">
+                    <span class="font-medium">
+                        John Doe (you)
+                    </span>
+                </div>
+                
+                <div class="text-center">
+                    <input type="number" 
+                            class="w-16 border border-gray-300 rounded p-2 text-center focus:ring-2 focus:ring-blue-500 focus:border-blue-500">
+                </div>
+                
+                <div class="text-center">
+                    <input type="number"
+                            class="w-16 border border-gray-300 rounded p-2 text-center focus:ring-2 focus:ring-blue-500 focus:border-blue-500">
+                </div>
+                
+                <div class="text-center">
+                    <input type="number"
+                            class="w-16 border border-gray-300 rounded p-2 text-center focus:ring-2 focus:ring-blue-500 focus:border-blue-500">
+                </div>
+            </div>
+        </div>
+
+        <!-- Submit Section -->
+        <div class="p-4 bg-gray-50 border-t border-gray-200">
+            <button type="submit" class="w-full bg-green-500 text-white py-3 rounded-lg font-semibold hover:bg-green-600 transition shadow-md">
+                <i class="fas fa-save mr-2"></i> Save Meal Entries
+            </button>
+        </div>
+    </form>
+
+    <!-- Help Text -->
+    <div class="mt-6 bg-blue-50 rounded-lg p-4 border border-blue-200">
+        <div class="flex items-start text-sm text-blue-800">
+            <i class="fas fa-info-circle mt-0.5 mr-2"></i>
+            <div>
+                <p class="font-medium">How to track meals:</p>
+                <ul class="mt-1 space-y-1">
+                    <li>• <strong>0</strong> = Didn't eat</li>
+                    <li>• <strong>1</strong> = One meal</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</main>
